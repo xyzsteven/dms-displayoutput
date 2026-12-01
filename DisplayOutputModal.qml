@@ -6,8 +6,9 @@ import qs.Common
 import qs.Modals.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
-DankModal {
+DModal {
     id: root
 
     layerNamespace: "dms:plugins:displayOutput"
@@ -170,7 +171,7 @@ DankModal {
                     width: parent.width
                     spacing: 10
 
-                    DankIcon {
+                    DIcon {
                         visible: root.currentView === "extend" || root.currentView === "single"
                         name: "arrow_back"
                         size: Theme.iconSize
@@ -208,7 +209,7 @@ DankModal {
                         height: 1
                     }
 
-                    DankActionButton {
+                    DActionButton {
                         iconName: "close"
                         iconSize: Theme.iconSize - 4
                         iconColor: Theme.surfaceText
@@ -216,7 +217,7 @@ DankModal {
                     }
                 }
 
-                DankListView {
+                DListView {
                     width: parent.width
                     spacing: Theme.spacingS
                     height: (60 * root.optionCount) + Theme.spacingS
@@ -247,7 +248,7 @@ DankModal {
                             anchors.verticalCenter: parent.verticalCenter
                             spacing: Theme.spacingM
 
-                            DankIcon {
+                            DIcon {
                                 name: model.icon
                                 size: Theme.iconSize
                                 color: Theme.surfaceText
